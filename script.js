@@ -312,7 +312,7 @@
         image: "manzil-ai.png",
         alt: "Manzil AI project preview",
         github: "https://github.com/ayushk1904/Manzil-AI",
-        demo: "https://hearing-clean-morrison-fever.trycloudflare.com/",
+        demo: "https://circle-nectar-carrousel.ngrok-free.dev/",
       },
     };
 
