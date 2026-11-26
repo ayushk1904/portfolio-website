@@ -294,7 +294,7 @@
         image: "lakshya.png",
         alt: "Lakshya project preview",
         github: "https://github.com/ayushk1904/Lakshya_ayush",
-        demo: "https://lakshya-ayush.vercel.app/",
+        demo: "https://reoccur-cloning-drizzly.ngrok-free.dev/",
       },
       manzil: {
         kicker: "Career Project",
